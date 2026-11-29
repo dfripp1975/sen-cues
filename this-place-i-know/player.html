@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tour player | This Place I Know</title>
+  <meta name="description" content="The This Place I Know tour player: watch, listen, map and read modes for every stop.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111318">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="player">
+  <a class="skip" href="#p-main">Skip to stop content</a>
+  <div class="player-wrap">
+    <div class="player-side" aria-hidden="true">
+      <p class="eyebrow">Tour player</p>
+      <h2 class="display" style="font-size:44px">Made for <em>your phone</em>.</h2>
+      <p class="muted">This player is designed for mobile browsers. On a laptop it shows in a phone-sized frame so you can try it.</p>
+    </div>
+    <div class="player-shell" id="player"></div>
+    <div class="player-side" aria-hidden="true">
+      <p class="eyebrow">Demo notes</p>
+      <p class="muted small">Narration uses your device&rsquo;s built-in voice for the demo. Location is never requested. Progress is saved in this browser only.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="stops-modal" hidden role="dialog" aria-modal="true" aria-labelledby="stops-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <button class="modal-close" type="button" data-close aria-label="Close stop list"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <h2 id="stops-title" class="display" style="font-size:34px">All stops</h2>
+      <ol class="stop-sheet" id="stop-sheet"></ol>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/media-manifest.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/map.js"></script>
+  <script src="assets/js/player.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explore experiences | This Place I Know</title>
+  <meta name="description" content="Search and filter self-guided video and audio walking tours by location, theme, price, duration and distance.">
+  <meta name="theme-color" content="#111318">
+  <link rel="canonical" href="https://thisplaceiknow.example/explore.html">
+  <meta property="og:title" content="Explore experiences | This Place I Know">
+  <meta property="og:description" content="Self-guided video and audio walking tours, launching in London.">
+  <meta property="og:url" content="https://thisplaceiknow.example/explore.html">
+  <meta property="og:image" content="https://thisplaceiknow.example/assets/img/og-image.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="theme-light" data-header="dark">
+  <div class="env" aria-hidden="true"></div>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero compact">
+      <div class="bg" data-media="explore-hero" data-scene="soho" data-route="false"></div>
+      <div class="wrap" data-reveal>
+        <p class="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span>Explore</p>
+        <h1>Explore <em>experiences</em></h1>
+        <p class="lede">Self-guided walks with a film, an audio story and a map at every stop. Filter by place, theme, price, duration or distance.</p>
+      </div>
+    </section>
+
+    <section class="sec-tight sec-paper">
+      <div class="wrap explore-layout">
+        <div class="sheet-backdrop" id="sheet-backdrop"></div>
+        <aside class="filters" id="filters" aria-labelledby="filters-title">
+          <div class="filters-head">
+            <h2 id="filters-title">Filters</h2>
+            <button class="filters-close" type="button" id="filters-close" aria-label="Close filters"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+          <form id="filter-form">
+            <fieldset class="filter-group"><legend>Location</legend><div id="f-location"></div></fieldset>
+            <fieldset class="filter-group"><legend>Theme</legend><div id="f-theme"></div></fieldset>
+            <fieldset class="filter-group"><legend>Price</legend>
+              <label class="check"><input type="checkbox" name="price" value="0-10"> Up to &pound;10</label>
+              <label class="check"><input type="checkbox" name="price" value="10-15"> &pound;10 to &pound;15</label>
+              <label class="check"><input type="checkbox" name="price" value="15-999"> Over &pound;15</label>
+            </fieldset>
+            <fieldset class="filter-group"><legend>Duration</legend>
+              <label class="check"><input type="checkbox" name="duration" value="0-60"> Under 1 hour</label>
+              <label class="check"><input type="checkbox" name="duration" value="60-120"> 1 to 2 hours</label>
+              <label class="check"><input type="checkbox" name="duration" value="120-999"> Over 2 hours</label>
+              <p class="hint">Tours with duration still to be confirmed are hidden while this filter is on.</p>
+            </fieldset>
+            <fieldset class="filter-group"><legend>Walking distance</legend>
+              <label class="check"><input type="checkbox" name="distance" value="0-2"> Under 2 km</label>
+              <label class="check"><input type="checkbox" name="distance" value="2-4"> 2 to 4 km</label>
+              <label class="check"><input type="checkbox" name="distance" value="4-99"> Over 4 km</label>
+              <p class="hint">We only publish distances after a route has been walked and measured.</p>
+            </fieldset>
+            <fieldset class="filter-group"><legend>Availability</legend>
+              <label class="check"><input type="checkbox" name="soon" value="1" checked> Include Coming Soon</label>
+            </fieldset>
+            <button class="btn btn-ghost btn-sm" type="reset" id="clear-all">Clear all filters</button>
+          </form>
+          <button class="btn btn-gold filters-apply" type="button" id="filters-apply">Show results</button>
+        </aside>
+
+        <div>
+          <div class="explore-toolbar">
+            <form class="search" role="search" id="search-form" aria-label="Search tours">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <label for="q" class="sr-only">Search tours and places</label>
+              <input id="q" name="q" type="search" placeholder="Search a place, street or theme" autocomplete="off">
+            </form>
+            <button class="btn btn-ghost filter-toggle" type="button" id="filter-toggle" aria-controls="filters" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span id="filter-count"></span></button>
+            <label class="select-wrap" for="sort">Sort
+              <select id="sort">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price, low to high</option>
+                <option value="price-desc">Price, high to low</option>
+                <option value="duration-asc">Duration, shortest first</option>
+                <option value="duration-desc">Duration, longest first</option>
+              </select>
+            </label>
+          </div>
+          <div class="result-meta">
+            <p id="result-count" role="status" aria-live="polite" style="margin:0">Loading experiences</p>
+            <div class="active-filters" id="active-filters"></div>
+          </div>
+          <div class="card-grid" id="results" aria-busy="true">
+            <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/media-manifest.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/explore.js"></script>
+</body>
+</html>

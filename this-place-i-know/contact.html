@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact | This Place I Know</title>
+  <meta name="description" content="Get in touch with This Place I Know about tours, partnerships, press or accessibility.">
+  <meta name="theme-color" content="#111318">
+  <link rel="canonical" href="https://thisplaceiknow.example/contact.html">
+  <meta property="og:title" content="Contact | This Place I Know">
+  <meta property="og:description" content="Get in touch with This Place I Know about tours, partnerships, press or accessibility.">
+  <meta property="og:url" content="https://thisplaceiknow.example/contact.html">
+  <meta property="og:image" content="https://thisplaceiknow.example/assets/img/og-image.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="theme-light" data-header="dark">
+  <div class="env" aria-hidden="true"></div>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero compact">
+      <div class="bg" data-media="contact-hero" data-scene="brighton" data-route="false"></div>
+      <div class="wrap" data-reveal>
+        <p class="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span>Contact</p>
+        <h1>Say <em>hello</em>.</h1>
+        <p class="lede">Questions about a tour, a partnership idea or a place you think we should film? Send us a message.</p>
+      </div>
+    </section>
+    <section class="sec sec-paper">
+      <div class="wrap split" style="align-items:start">
+        <div data-reveal>
+          <p class="eyebrow">Other ways to reach us</p>
+          <h2>We read <em>every message</em>.</h2>
+          <p class="lede">Email: <span class="placeholder">[hello@your-domain]</span></p>
+          <p class="muted">Add the real contact email, and a postal address if needed, before launch.</p>
+          <div class="notice notice-warn" style="margin-top:24px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20Z"/><path d="M12 10v4M12 17v.5"/></svg><span><strong>Backend connection pending.</strong> This form works in the browser and validates your answers, but messages are not sent anywhere yet. In this preview they are stored only in this browser.</span></div>
+        </div>
+        <div class="form-card" data-form-host>
+          <form data-demo-form="contact" novalidate aria-describedby="form-summary">
+            <p id="form-summary" class="err" data-form-summary role="alert" style="margin-bottom:12px"></p>
+            <div class="form-grid">
+              <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name" required data-msg="Please tell us your name."><p class="err"></p></div>
+              <div class="field"><label for="c-email">Email address</label><input id="c-email" name="email" type="email" autocomplete="email" required data-msg="Please enter your email address."><p class="err"></p></div>
+            </div>
+            <div class="field"><label for="c-topic">What is it about?</label>
+              <select id="c-topic" name="topic" required data-msg="Please choose a topic.">
+                <option value="">Choose a topic</option>
+                <option value="tour">A tour I have bought or want to buy</option>
+                <option value="partner">A partnership or commercial enquiry</option>
+                <option value="suggest">Suggest a place</option>
+                <option value="accessibility">Accessibility</option>
+                <option value="press">Press</option>
+                <option value="other">Something else</option>
+              </select><p class="err"></p></div>
+            <div class="field" id="org-field" hidden><label for="c-org">Organisation <span class="muted small">(optional)</span></label><input id="c-org" name="organisation" type="text" autocomplete="organization"></div>
+            <div class="field"><label for="c-msg">Your message</label><p class="hint" id="c-msg-hint">A few sentences is plenty.</p><textarea id="c-msg" name="message" required minlength="10" aria-describedby="c-msg-hint" data-msg="Please write a short message."></textarea><p class="err"></p></div>
+            <div class="field"><label class="check"><input type="checkbox" name="consent" required data-msg="Please confirm so we can reply."> <span>I agree that This Place I Know can use these details to reply to me. See the <a href="privacy.html">privacy notice</a>.</span></label><p class="err"></p></div>
+            <button class="btn btn-gold" type="submit">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/media-manifest.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>

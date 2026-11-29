@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Tours | This Place I Know</title>
+  <meta name="description" content="Sign in to open the tours you have bought.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111318">
+  <link rel="canonical" href="https://thisplaceiknow.example/account.html">
+  <meta property="og:title" content="My Tours | This Place I Know">
+  <meta property="og:description" content="Sign in to open the tours you have bought.">
+  <meta property="og:url" content="https://thisplaceiknow.example/account.html">
+  <meta property="og:image" content="https://thisplaceiknow.example/assets/img/og-image.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="theme-light" data-header="dark">
+  <div class="env" aria-hidden="true"></div>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero compact">
+      <div class="bg" data-media="my-tours-hero" data-scene="oxford" data-route="false"></div>
+      <div class="wrap" data-reveal>
+        <p class="crumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span>My Tours</p>
+        <h1>My <em>Tours</em></h1>
+        <p class="lede">Your library of self-guided experiences.</p>
+      </div>
+    </section>
+    <section class="sec sec-paper">
+      <div class="wrap">
+        <div class="notice notice-warn" style="margin-bottom:32px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><strong>Accounts are not live yet.</strong> These sign-in and registration screens are templates. They do not check a password or create an account. The library below shows tours added to the demo library on this device.</span></div>
+        <div class="split" style="align-items:start">
+          <div class="form-card" id="auth-card">
+            <div class="auth-tabs" role="tablist" aria-label="Sign in or register">
+              <button type="button" role="tab" id="tab-in" aria-selected="true" aria-controls="pane-in">Sign in</button>
+              <button type="button" role="tab" id="tab-up" aria-selected="false" aria-controls="pane-up" tabindex="-1">Register</button>
+            </div>
+            <form id="pane-in" role="tabpanel" aria-labelledby="tab-in" novalidate>
+              <div class="field"><label for="in-email">Email address</label><input id="in-email" type="email" autocomplete="email" required><p class="err"></p></div>
+              <div class="field"><label for="in-pass">Password</label><input id="in-pass" type="password" autocomplete="current-password" required><p class="err"></p></div>
+              <button class="btn btn-gold btn-block" type="submit">Sign in</button>
+              <p class="small muted" style="margin:14px 0 0"><a href="#" data-demo-link>Forgotten your password?</a></p>
+              <p class="err" data-auth-msg role="status" style="margin-top:14px"></p>
+            </form>
+            <form id="pane-up" role="tabpanel" aria-labelledby="tab-up" hidden novalidate>
+              <div class="field"><label for="up-name">Your name</label><input id="up-name" type="text" autocomplete="name" required><p class="err"></p></div>
+              <div class="field"><label for="up-email">Email address</label><input id="up-email" type="email" autocomplete="email" required><p class="err"></p></div>
+              <div class="field"><label for="up-pass">Create a password</label><p class="hint" id="up-pass-hint">At least 10 characters.</p><input id="up-pass" type="password" autocomplete="new-password" minlength="10" required aria-describedby="up-pass-hint"><p class="err"></p></div>
+              <div class="field"><label class="check"><input type="checkbox" required> <span>I agree to the <a href="terms.html">terms</a> and have read the <a href="privacy.html">privacy notice</a>.</span></label></div>
+              <button class="btn btn-gold btn-block" type="submit">Create account</button>
+              <p class="err" data-auth-msg role="status" style="margin-top:14px"></p>
+            </form>
+          </div>
+          <div>
+            <div class="sec-head" style="margin-bottom:20px"><div><p class="eyebrow">Demo library on this device</p><h2 style="font-size:clamp(32px,3.4vw,44px)">Your <em>tours</em></h2></div></div>
+            <div id="library" style="display:grid;gap:14px"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/media-manifest.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/account.js"></script>
+</body>
+</html>

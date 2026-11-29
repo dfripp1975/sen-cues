@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tour | This Place I Know</title>
+  <meta name="description" content="A self-guided video and audio walking experience from This Place I Know.">
+  <meta name="theme-color" content="#111318">
+  <link rel="canonical" href="https://thisplaceiknow.example/tour.html">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Tour | This Place I Know">
+  <meta property="og:url" content="https://thisplaceiknow.example/tour.html">
+  <meta property="og:image" content="https://thisplaceiknow.example/assets/img/og-image.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="theme-light" data-header="dark">
+  <div class="env" aria-hidden="true"></div>
+  <header id="site-header"></header>
+  <!-- Tour detail template: tour.html?t=<id>. Content comes from TOURS in data.js. -->
+  <main id="main" tabindex="-1">
+    <div id="tour-root"></div>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <div class="modal" id="buy-modal" hidden role="dialog" aria-modal="true" aria-labelledby="buy-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <button class="modal-close" type="button" data-close aria-label="Close"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <p class="eyebrow">Checkout</p>
+      <h2 id="buy-title" class="display" style="font-size:40px">Payments are <em>not live yet</em></h2>
+      <p class="muted">This is a preview of the site. No card details are taken and nothing is charged. To try the tour player, you can add this tour to a demo library stored only on this device.</p>
+      <div class="notice" style="margin:18px 0 24px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span><strong>For developers:</strong> connect a payment provider (for example Stripe Checkout) and grant access server-side. See README, section "Purchasing".</span></div>
+      <div class="btn-row"><button class="btn btn-gold" type="button" id="demo-add">Add to demo library</button><button class="btn btn-ghost" type="button" data-close>Not now</button></div>
+    </div>
+  </div>
+
+  <div class="modal" id="preview-modal" hidden role="dialog" aria-modal="true" aria-labelledby="preview-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box wide">
+      <button class="modal-close" type="button" data-close aria-label="Close preview"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div id="preview-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/media-manifest.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/map.js"></script>
+  <script src="assets/js/tour.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>
