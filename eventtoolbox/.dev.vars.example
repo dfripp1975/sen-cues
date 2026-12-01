@@ -1,0 +1,27 @@
+# Copy to .dev.vars for local development with `npm run preview`.
+# NEVER commit real secrets. In production set these as encrypted
+# environment variables (secrets) in the Cloudflare Pages dashboard.
+
+ENVIRONMENT=development
+SITE_URL=http://localhost:8788
+
+# Random 32+ byte secret used to sign session cookies:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+SESSION_SECRET=
+
+# Stripe (use TEST mode keys locally: sk_test_..., whsec_...)
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
+STRIPE_PRICE_EVENT_PASS=
+STRIPE_PRICE_PROFESSIONAL=
+STRIPE_PRICE_FOUNDING=
+STRIPE_PRICE_LIFETIME=
+# "true" to let Stripe Tax calculate tax (requires Stripe Tax set up)
+STRIPE_AUTOMATIC_TAX=false
+
+# Bearer token for the admin licence recovery endpoint (long random string)
+ADMIN_TOKEN=
+
+# Development only: allows /api/dev/unlock on localhost to test premium tools
+# without a purchase. Ignored when ENVIRONMENT=production.
+ALLOW_DEV_UNLOCK=true
