@@ -1,0 +1,20 @@
+import type { QA } from './toolContent';
+
+export const FAQS: QA[] = [
+  { q: 'What is EventToolbox?', a: 'EventToolbox is a collection of calculators, planners and document generators for people who organise events. It helps you work out profit and break-even, plan budgets and timelines, build run-sheets and generate event documents.' },
+  { q: 'Is EventToolbox a ticketing platform?', a: 'No. EventToolbox does not sell tickets. Keep using your preferred ticketing provider (such as Eventbrite or any other) and use EventToolbox for planning, finance and documents alongside it.' },
+  { q: 'Do I need to create an account?', a: 'No. The ten free tools work without registration or payment details. Premium access uses a licence key rather than an account with a password.' },
+  { q: 'Where is my event information stored?', a: 'On your own device, in your browser’s storage. Your event projects, budgets, attendee information and documents are not uploaded to our servers. The only information we store is what is needed to verify a purchase and your licence.' },
+  { q: 'What happens if I clear my browser data?', a: 'Clearing site data for EventToolbox removes your saved projects from that browser. Export a backup regularly from Import & Export so you can restore your projects.' },
+  { q: 'Can I use EventToolbox on more than one device?', a: 'Yes, but projects do not sync automatically. Export a backup on one device and import it on another. Your licence key can be activated on each device you use.' },
+  { q: 'Which tools are free?', a: 'Event Profit, Break-Even, Ticket Pricing, Event ROI, Booking Fee, Catering Cost, Staffing Cost, Attendance Estimator, Event Countdown and Event Readiness Checker are free.' },
+  { q: 'What do I get with premium access?', a: 'The ten premium tools that are available now: Advanced Budget Planner, Ticket Sales Forecasting, Cash Flow Planner, Timeline Generator, Marketing Campaign Builder, Run-Sheet Generator, Event Management Plan Builder, Complete Event Document Pack, Post-Event Report Generator and Event Project Planner, plus premium exports. Planned tools are listed on the All Tools page and are not part of current membership benefits until released.' },
+  { q: 'Is premium a subscription?', a: 'No. Every option is a one-off payment. The Event Pass lasts 30 days and Professional lasts 12 months; neither renews automatically. Founding and Standard Lifetime memberships are one-off payments for the operational lifetime of the core product.' },
+  { q: 'How do payments work?', a: 'Payments are processed securely by Stripe. We never see or store your card details. After payment you receive a licence key, which activates premium access on any device.' },
+  { q: 'I lost my licence key. What can I do?', a: 'If you are still signed in on a device, open Membership and generate a replacement key. Otherwise contact support with your purchase email and Stripe receipt, and we will verify the purchase and reissue a key.' },
+  { q: 'Can I get a refund?', a: 'See the Refund Policy for details. A refunded purchase ends premium access.' },
+  { q: 'Do the documents guarantee my event is compliant or safe?', a: 'No. Generated legal, safety and compliance documents are editable starting-point templates. They must be adapted to your event and reviewed by an appropriately competent or qualified person.' },
+  { q: 'Do the calculators include VAT?', a: 'Only where a tool asks for a VAT or tax rate, and then only at the rate you choose. EventToolbox does not determine your tax obligations — check with your accountant or tax authority.' },
+  { q: 'Can I use other currencies?', a: 'Yes. Choose from GBP, USD, EUR, CAD, AUD, NZD, CHF, AED, INR, ZAR, JPY and SGD, and set your date, time and number formats in Settings. Currencies are never converted automatically.' },
+  { q: 'Do you use AI to generate content?', a: 'No. Calculations use transparent formulas, and documents and marketing copy are built from structured templates and conditional logic, entirely in your browser.' },
+];

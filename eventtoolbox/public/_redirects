@@ -1,0 +1,3 @@
+# Workspace routes are client-rendered; serve the empty app shell (not the prerendered homepage).
+/app          /_shell/  200
+/app/*        /_shell/  200

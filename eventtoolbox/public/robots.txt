@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /checkout
+Disallow: /payment/
+Disallow: /activate
+Disallow: /restore
+Disallow: /membership-expired
+Disallow: /api/
+Sitemap: __SITE_URL__/sitemap.xml
