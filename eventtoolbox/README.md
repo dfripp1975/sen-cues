@@ -172,6 +172,19 @@ BASE_URL=http://localhost:8788 npm run e2e
 
 ## Cloudflare deployment
 
+### Automated (recommended)
+
+```bash
+npm install
+npm run setup
+```
+
+The script asks for your Pages project name, domain, support email, company name and Stripe secret key, then: logs in to Cloudflare, creates the Pages project and D1 database, applies migrations, creates the Stripe products/prices (from `shared/pricing.ts`) and webhook, generates `SESSION_SECRET` and `ADMIN_TOKEN`, writes `.env` and `wrangler.toml`, builds, uploads the secrets, deploys and checks `/api/config`. It is safe to re-run: existing resources are reused. Run it with a **test** key first, test a purchase and refund, then run it again with your **live** key. The only manual step left is adding your custom domain in the Cloudflare dashboard (Pages → Custom domains).
+
+`.setup-state.json` (git-ignored) keeps the generated session secret and admin token so re-runs don't sign everyone out. Keep it private. Stripe webhooks are pointed at the project's `*.pages.dev` address, which always reaches the deployment.
+
+### Manual
+
 1. **Create the D1 database**
    ```bash
    npx wrangler login
